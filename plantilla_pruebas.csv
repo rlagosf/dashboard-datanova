@@ -1,0 +1,7 @@
+id_prueba,dimension,tarea,entrada_o_condicion,resultado_esperado,resultado_obtenido,estado,problema_detectado,mejora_aplicada,verificacion_posterior
+P01,funcional,Filtrar producto P10,P10,Indicadores y gráficos solo P10,,,,,
+P02,funcional,Filtrar canal Web,Web,Todos los componentes coherentes,,,,,
+P03,predictiva,Ejecutar caso de referencia,casos_prueba_modelo.csv,Error absoluto menor o igual a 0.01,,,,,
+P04,accesibilidad,Navegar con teclado,Controles principales,Se puede alcanzar e identificar controles,,,,,
+P05,comunicacional,Interpretar diferencia entre ingresos de canales,Selección todos,Conclusión sustentada en valores,,,,,
+P06,comunicacional,Interpretar predicción,Una observación,Identifica horizonte y carácter estimativo,,,,,
